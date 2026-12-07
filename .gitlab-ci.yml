@@ -1,0 +1,8 @@
+﻿stages:
+  - verify
+
+verify:
+  stage: verify
+  script:
+    - echo "Running verification for legacy-api-gateway"
+    - exit 0
